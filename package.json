@@ -1,0 +1,35 @@
+{
+  "name": "cardano-utxo-contention",
+  "version": "0.1.0",
+  "description": "Deterministic Cardano UTxO contention simulator, conflict classifier, retry/recovery tracker, and shared-vs-partitioned architecture comparator for CI.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "cardano-utxo-contention": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node src/cli.mjs compare --seed 77 --users 12"
+  },
+  "keywords": [
+    "cardano",
+    "utxo",
+    "contention",
+    "concurrency",
+    "plutus",
+    "batcher",
+    "ci"
+  ],
+  "author": "MeshFrontLab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
